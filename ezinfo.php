@@ -13,7 +13,7 @@ class OCCronjobsInfo
     {
         return array(
             'Name' => "<a href='https://github.com/se7enxweb/occronjobs'>OpenContent Cronjobs</a>",
-            'Version' => "1.3",
+            'Version' => "1.4",
             'Copyright' => array( "Copyright (C) <a href='http://www.opencontent.it'>OpenContent Scarl</a>",
                                   "Copyright (C) 1998 - 2026 7x and the Exponential Foundation" ),
             'Author' => "OpenContent and 7x",
