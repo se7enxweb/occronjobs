@@ -295,3 +295,5 @@ occronjobs was written by OpenContent (http://www.opencontent.it) for eZ Publish
 4, the content management system eZ Systems developed until its creator
 discontinued it. 7x maintains it for Exponential, which continues that code
 base. See [CHANGELOG.md](CHANGELOG.md) for the release history.
+
+**Official status:** Officially Approved for Exponential 6.
